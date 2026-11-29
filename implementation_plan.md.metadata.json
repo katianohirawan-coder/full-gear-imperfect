@@ -1,0 +1,6 @@
+{
+  "summary":  "Rencana pemisahan modul perhitungan murni 3.1-no-gear yang terkunci, perbaikan pencocokan Arcana berbasis ID persis agar stat tanpa gear cocok dengan in-game, serta pembersihan tombol test case sehingga pengguna bebas memilih karakter dari kondisi awal Arcana dan Gear kosong.",
+  "updatedAt":  "2026-11-29T10:42:32.518196190Z",
+  "requestFeedback":  true,
+  "userFacing":  true
+}
